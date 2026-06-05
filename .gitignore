@@ -1,0 +1,20 @@
+# Ignore everything by default
+*
+.*
+
+# Whitelist printer configuration files
+!README.md
+!.gitignore
+!printer.cfg
+!macros.cfg
+!timelapse.cfg
+!leds.cfg
+!moonraker.conf
+!moonraker-obico.cfg
+!moonraker-obico-update.cfg
+!crowsnest.conf
+!KlipperScreen.conf
+!plr.cfg
+!shell_command.cfg
+!sonar.conf
+!KAMP_Settings.cfg
