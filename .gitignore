@@ -16,3 +16,8 @@
 !shell_command.cfg
 !sonar.conf
 !KAMP_Settings.cfg
+
+# Eve (Voron 0.2) config mirror
+!EVE
+EVE/*
+!EVE/printer.cfg
